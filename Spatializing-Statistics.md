@@ -1,3 +1,8 @@
+## Best Practices 
+
+GSGF Europe - Implementation guide for the Global Statistical Geospatial Framework in Europe 
+Annex 2: Good Practice Cases https://www.efgs.info/wp-content/uploads/geostat/3/GEOSTAT3_GSGF_EuropeanImplementationGuide_Annex-2_GoodPractice_v1.pdf
+
 ## Various activities in International groups
 
 DRAFT A Guide to Data Integration for Official Statistics High Level Group for the Modernisation of Official Statistics Data Integration Project Version 1.0 January 2017
