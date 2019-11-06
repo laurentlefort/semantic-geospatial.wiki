@@ -37,6 +37,8 @@ Cited by:
 
 Geographic Knowledge Graph (GeoKG): A Formalized Geographic Knowledge Representation https://www.mdpi.com/2220-9964/8/4/184/pdf
 
+NZ (2017)  e-IDI proof of concept report http://www.mfe.govt.nz/sites/default/files/media/eidi_technical_report_2017.pdf
+
 ## Other types of Linked Geospatial Data 
 
 Kadaster example (.nl) 
