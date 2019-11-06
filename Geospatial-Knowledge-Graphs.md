@@ -43,12 +43,6 @@ Kadaster example (.nl)
 * B. E. Guliker DATA STORYTELLING: VISUALISING LINKED OPEN DATA OF THE DUTCH KADASTER https://essay.utwente.nl/78831/2/Guliker_BA_EEMCS.pdf   
 * Code https://git.snt.utwente.nl/s1789449/gp-kadaster-dashboard 
 
-GViz - An Interactive WebApp to Support GeoSPARQL over Integrated Building Information https://dl.acm.org/citation.cfm?id=3316536&dl=ACM&coll=DL WWW'19 _3D YasGUI_ 
-
-Joseph O’Donovan Supporting the Integration of Building Data and Geospatial Data
-https://scss.tcd.ie/publications/theses/diss/2019/TCD-SCSS-DISSERTATION-2019-008.pdf
-* cites Wicket https://arthur-e.github.io/Wicket/sandbox-gmaps3.html
-
 2007 Ressler and Dean: State of the practice http://ceur-ws.org/Vol-299/33.pdf 
 
 RISIS Summer school http://risis.eu/event/geography-training/ 
