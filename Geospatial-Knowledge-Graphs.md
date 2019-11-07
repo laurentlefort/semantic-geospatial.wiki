@@ -1,5 +1,9 @@
 ## Geospatial Knowledge Graphs
 
+Yago2Geo http://yago2geo.di.uoa.gr/ https://github.com/nkaralis/Yago_Extension
+Nikolaos Karalis, Georgios Mandilaras, and Manolis Koubarakis (2019) YAGO2geo Extending the YAGO2 Knowledge Graph with Precise Geospatial Information http://cgi.di.uoa.gr/~koubarak/publications/2019/yago2geo_iswc2019.pdf
+* Nikolaos S. Karalis Master thesis https://pergamos.lib.uoa.gr/uoa/dl/frontend/file/lib/default/data/2819698/theFile
+
 Simon Scheider http://www.geographicknowledge.de/software.html 
 http://www.semantic-web-journal.net/content/exploratory-querying-sparql-endpoints-space-and-time-1 https://github.com/lodum/SPEX 
 
