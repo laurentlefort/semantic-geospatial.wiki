@@ -21,4 +21,9 @@ Presentations at the 2016 Nordiskt statistikermöte (run only every 3 years) htt
 
 Work on UNGGIM Core data: http://un-ggim-europe.org/content/wg-a-core-data 
 
+## Understanding the Multi-disciplinary nature of standards
 
+van den Brink, Linda; Folmer, Erwin; and Jakobs, Kai, "On Multi-Disciplinary Standardisation – The Case of Spatial Data on the Web" (2019). BLED 2019 Proceedings. 36. https://aisel.aisnet.org/bled2019/36
+
+ISO TC 211 (2013) The UN-GGIM inventory of issues and geographic information standardization 
+https://www.iho.int/mtg_docs/International_Organizations/UN-GGIM/Report_to_UNCE_GGIM_on_GI_Standards.pdf
