@@ -27,3 +27,10 @@ van den Brink, Linda; Folmer, Erwin; and Jakobs, Kai, "On Multi-Disciplinary Sta
 
 ISO TC 211 (2013) The UN-GGIM inventory of issues and geographic information standardization 
 https://www.iho.int/mtg_docs/International_Organizations/UN-GGIM/Report_to_UNCE_GGIM_on_GI_Standards.pdf
+(2015) A Guide to the Role of Standards in Geospatial Information Management http://ggim.un.org/documents/Standards%20Guide%20for%20UNGGIM%20-%20Final.pdf
+
+Gerardo Esparza and Steven Ramage (2014) National Mapping Authority Perspective: International Geospatial Standards http://ggim.un.org/knowledgebase/KnowledgebaseArticle52079.aspx
+
+Sixth meeting of the Expert Group on the Integration of Statistical and Geospatial Information
+http://ggim.un.org/meetings/2019/EG-ESGI-Manchester
+
