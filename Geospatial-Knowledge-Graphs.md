@@ -43,6 +43,31 @@ Geographic Knowledge Graph (GeoKG): A Formalized Geographic Knowledge Representa
 
 NZ (2017)  e-IDI proof of concept report http://www.mfe.govt.nz/sites/default/files/media/eidi_technical_report_2017.pdf
 
+### - UPDATE (November 2021) -
+
+Bo Yan (2016) A Data-Driven Framework for Assisting Geo-Ontology Engineering Using a Discrepancy Index https://escholarship.org/content/qt5dj5w19m/qt5dj5w19m_noSplash_b2dce6ba55d1f4eb404df5410b6c9ae2.pdf?t=prk15q 
+
+J. Siao Him Fa (2018) A Brokering Approach to Federating Spatial Data in a Semantic Web Environment https://espace.curtin.edu.au/handle/20.500.11937/69354  CRC SI
+
+Adlan, Chaidir Arsyan (2018) Linked spatial data: Beyond the linked open data cloud. http://essay.utwente.nl/85863/ 
+
+S. Amir Raza (2019) Comparison of geospatial support in RDF triple stores https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=8974835&fileOId=8974862
+https://github.com/Raza-Amir-Syed/TestGeoRDFStores
+Weiming Huang, Syed Amir Raza, Oleg Mirzov and Lars Harrie (2019) Assessment and Benchmarking of Spatially-Enabled RDF stores for Next Generation of Spatial Data Infrastructure. https://www.mdpi.com/2220-9964/8/7/310/pdf https://github.com/RightBank/Benchmarking-spatially-enabled-RDF-stores
+
+Ikrom Nishanbaev, Erik Champion and David A. McMeekin (2020) A Comparative Evaluation of Geospatial Semantic Web Frameworks for Cultural Heritage https://www.mdpi.com/2571-9408/3/3/48 
+
+Joseph Abhayaratna, Linda van den Brink, Nicholas Car, Rob Atkinson, Timo Homburg, Frans Knibbe, Kris McGlinn, Anna Wagner, Mathias Bonduel, Mads Holten Rasmussen, Florian Thiery (2020)  OGC Benefits of Representing Spatial Data Using Semantic and Graph Technologies http://www.opengis.net/doc/wp/using-semantic-graph
+
+Serena Coetzee, Ivana Ivánová, Helena Mitasova and Maria Antonia Brovelli (2020) Open Geospatial Software and Data A Review https://www.mdpi.com/2220-9964/9/2/90 
+
+Regalia, Blake D. (2020) Regalia Computational Time and Space Tradeoffs in Geo Knowledge Graphs https://escholarship.org/content/qt7vb2448b/qt7vb2448b.pdf 
+
+Alishiba Dsouza, Nicolas Tempelmeier, Ran Yu, Simon Gottschalk, and Elena Demidova. 2021. WorldKG: A World-Scale Geographic Knowledge Graph. In Proc. CIKM '21  https://dl.acm.org/doi/abs/10.1145/3459637.3482023  https://zenodo.org/record/4953986#.YVVjv5pBy70  https://github.com/alishiba14/WorldKG-Knowledge-Graph 
+Alishiba Dsouza, Nicolas Tempelmeier, Elena Demidova. (2021) Towards Neural Schema Alignment for OpenStreetMap and Knowledge Graphs. ISWC 2021.  https://arxiv.org/pdf/2107.13257.pdf  or https://www.springerprofessional.de/en/towards-neural-schema-alignment-for-openstreetmap-and-knowledge-/19712080 https://github.com/alishiba14/NCA-OSM-to-KGs 
+WorldKG https://www.worldkg.org/ 
+
+
 ## Other types of Linked Geospatial Data 
 
 Kadaster example (.nl) 
