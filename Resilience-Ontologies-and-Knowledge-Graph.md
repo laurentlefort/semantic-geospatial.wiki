@@ -14,11 +14,6 @@ Related work:
 * GDELT dataset
 * ManuSquare project
 
-Manu-Square ontology
-* https://www.manusquare.eu/deliverables/
-* https://repository.supsi.ch/12666/1/An%20Ontology%20Based%20Semantic%20Data%20Model%20Supporting%20A%20Maas%20Digital%20Platform.pdf
-* https://github.com/vujasm/mode
-
 ### References previously compiled 
 
 2010 Catherine Stephenson and 2012 Fire NSW - CSIRO Impacts framework
@@ -64,3 +59,23 @@ http://www.jensortmann.de/ontologies/resilience-ontology1.owl
 2018 Daniel A Dispositional Perspective of Resilience http://hss.ulb.uni-bonn.de/2019/5483/5483.pdf
 
 2014 Building an Ontology of Community Resilience to a Disaster https://www.researchgate.net/publication/337199818_Building_an_Ontology_of_Community_Resilience_to_a_Disaster
+
+### Use of Knowledge Graphs for Resilience
+
+Fuels Knowledge Graph Project (FKGP), funded through the Federal Chief Data Officers (CDO) Council, explored the use of knowledge graphs to achieve more consistent and reliable fuel management performance measures https://resources.data.gov/resources/Fuels_Knowledge_Graph_Project/
+
+INSPIRE standards as a framework for artificial intelligence applications: a landslide example 
+https://nhess.copernicus.org/articles/20/3455/2020/ 
+
+Pattern-Based Ontology Modeling and Reasoning for Emergency System https://www.jstage.jst.go.jp/article/transinf/E101.D/9/E101.D_2017EDP7383/_article 
+
+### Supply chain resilience use cases, requirements 
+
+Australian Productivity Commission Vulnerable Supply Chains https://www.pc.gov.au/inquiries/completed/supply-chains/report  
+
+Manu-Square Project 
+* aims to deploy a European Platform-enabled marketplace fostering a dynamic establishment of value networks, enabling the matching of the availability and demand of manufacturing capacities and thus rendering an Industry’s optimal utilization of unused installed capacities, that would be otherwise remain unutilized.
+* https://www.manusquare.eu/deliverables/
+* https://repository.supsi.ch/12666/1/An%20Ontology%20Based%20Semantic%20Data%20Model%20Supporting%20A%20Maas%20Digital%20Platform.pdf
+* https://github.com/vujasm/mode
+
